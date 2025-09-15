@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Arial', 'Times New Roman', Times, serif;
+    background: #590808;
+    line-height: 1.6;
+}
+
+header {
+    background: #000000;
+    color: #fff0ea;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff0ea;
+    transition: transform 0.4s ease, color 0.4s ease;
+}
+
+nav ul li a:hover {
+    transform: scale(1.05);
+    color: #590808;
+}
+
+section {
+    padding: 2rem;
+    margin: 1rem;
+    background: #fff0ea;
+    border-radius: 8px;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.container h2 {
+    transition: transform 0.4s ease, color 0.5s;
+    text-align: center;
+    width: fit-content;
+}
+
+.container h2:hover {
+    transform: scale(1.15);
+    color: #590808;
+}
+
+.sinopse {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    color: black;
+}
+
+.sinopse-info {
+    flex: 1;
+}
+
+.sinopse-info h2 {
+    margin-bottom: 0.5rem;
+}
+
+.sinopse-info p {
+    font-size: 1rem;
+    color: #590808;
+}
+
+.capa-filme {
+    width: 200px;
+    height: 270px;
+    border-radius: 10%;
+    border: 2px dashed #590808;
+}
+
+.cards {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 10px;
+    justify-content: center;
+
+
+}
+
+.card {
+    background: #f6f5f5;
+    border-radius: 8px;
+    padding: 1rem;
+    width: 100%;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    color: #590808;
+}
+
+.card h3 {
+    transition: color 0.4s;
+}
+
+.tanjiro,
+.nezuko,
+.zenitsu,
+.inosuke,
+.rengoku,
+.enmu {
+    height: 400px;
+    width: 300px;
+    border-radius: 10%;
+}
+
+.curiosidades {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.curio {
+    background: #f6f5f5;
+    border-radius: 8px;
+    padding: 1rem;
+    width: 50%;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.curio:hover {
+    transform: scale(1.05);
+}
+
+.f {
+    font-weight: 600;
+    transition: color 0.4s ease;
+}
+
+.curio .f:hover {
+    color: #590808;
+}
+
+.curio i {
+    font-size: 25px;
+    color: #590808;
+    transition: color 0.4s linear;
+}
+
+.curio i:hover {
+    color: #590808;
+}
+
+.video {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
